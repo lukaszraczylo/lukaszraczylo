@@ -165,9 +165,9 @@ Most of my code is private (either mine or business choice), but the bits which 
 
 ## AI and LLM tooling
 
-<img src="https://img.shields.io/badge/5_projects-8957E5?style=for-the-badge" alt="5 projects" />
+<img src="https://img.shields.io/badge/6_projects-8957E5?style=for-the-badge" alt="6 projects" />
 
-<sub>Memory, self-improvement, gateway and testing tools for LLMs.</sub>
+<sub>Memory, self-improvement, agent coordination, gateway and testing tools for LLMs.</sub>
 
 <table>
   <tr>
@@ -199,7 +199,13 @@ Most of my code is private (either mine or business choice), but the bits which 
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/lukaszraczylo/agent-collab">agent-collab</a></h3>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /> <img src="https://img.shields.io/github/stars/lukaszraczylo/agent-collab?style=flat-square&logo=github&label=stars&labelColor=0f2027&color=58A6FF" alt="Stars" /><br/><br/>
+      Lets several coding agents work in one git clone without breaking each other's work. Each task claims path prefixes and gets its own worktree. A serial local merge queue rebases, checks and lands one branch at a time, and rejects a branch that removes work landed after it started.<br/><br/>
+      <a href="https://github.com/lukaszraczylo/agent-collab">Repository</a>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/lukaszraczylo/oss-telemetry">oss-telemetry</a></h3>
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /> <img src="https://img.shields.io/github/stars/lukaszraczylo/oss-telemetry?style=flat-square&logo=github&label=stars&labelColor=0f2027&color=58A6FF" alt="Stars" /><br/><br/>
       Go client that sends one anonymous "this binary started" ping to a central ingest endpoint. Embed it in open-source projects to see approximate adoption and version spread without collecting anything that identifies a user.<br/><br/>
